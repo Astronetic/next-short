@@ -30,7 +30,7 @@ NextShort is a small browser extension for YouTube Shorts. When a Short ends, it
 - `content.js` — watches Shorts playback and moves to the next video
 - `popup.html`, `popup.css`, `popup.js` — popup UI and toggle state
 - `icons/` — extension icons
-- `logo.svg` — project logo
+- `logo.png` — project logo
 
 ## Publish to GitHub
 
